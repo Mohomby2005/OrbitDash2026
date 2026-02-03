@@ -1,0 +1,11 @@
+<resources>
+    <color name="od_primary">#0B1021</color>
+    <color name="od_primary_dark">#070A14</color>
+    <color name="od_accent">#18FFFF</color>
+
+    <color name="od_text">#EAF2FF</color>
+    <color name="od_dim">#90A4AE</color>
+    <color name="od_red">#FF5252</color>
+    <color name="od_green">#69F0AE</color>
+    <color name="od_yellow">#FFD740</color>
+</resources>
